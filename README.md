@@ -1,0 +1,14 @@
+# Azerbaijan law: court decisions
+
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Azerbaijan's case law, which global-law reads at `azerbaijan/national/caselaw/`.
+
+Decisions of Azerbaijan's higher courts, with the text each court publishes (in Azerbaijani):
+
+- Constitutional Court (Azərbaycan Respublikasının Konstitusiya Məhkəməsi): every decision and ruling (Qərarlar, Qərardadlar) in the Court's register, constcourt.gov.az, 1998 onwards.
+- Plenum of the Supreme Court (Ali Məhkəmənin Plenumu): its decisions on judicial practice, from the unified legal-acts database e-qanun.az and the Court's own list on supremecourt.gov.az, with the chambers' decisions that unify practice.
+- Supreme Court (Azərbaycan Respublikasının Ali Məhkəməsi): cassation decisions of its chambers. Before 2019 and where the Court's own database held them, from its decision database sc.supremecourt.gov.az: that database does not answer from here, so those texts are the copies of its decision pages and decision PDFs kept by the Internet Archive (each file names the archive copy). From 2019, from the courts' public decision register (courts.gov.az), through the open dataset [ismatsamadov/azerbaijan-court-data](https://huggingface.co/datasets/ismatsamadov/azerbaijan-court-data) (Hugging Face, CC BY 4.0), a copy of that register with the courts' anonymised decision PDFs; a decision already held from the archive copies is not added twice.
+- Appeal courts (Bakı, Gəncə, Sumqayıt, Şəki and Şirvan Apellyasiya Məhkəməsi) and the Supreme Court of the Nakhchivan Autonomous Republic (Naxçıvan Muxtar Respublikasının Ali Məhkəməsi): their decisions in the courts' public decision register, 2019 onwards, from the same dataset. These files name the dataset file they were read from (`Secondary-source:` in each commit).
+
+One file per decision and one commit per decision, dated the day the decision was made. The Supreme Court anonymises private parties before publication. Protected matters (minors, family, sexual offences, health, asylum) are left out. Layout: `<court>/<year>/<number>.md` (Constitutional Court and Plenum files are named by date and number), each with YAML front matter (court, date, number, url, source).
+
+Currently: 121,215 decisions published, made up to 2026-11-23 (58.25% of 208,098: Constitutional Court register 656, Supreme Court Plenum and unifying decisions 164, Supreme Court cassation cases 107,915, appeal courts and the Nakhchivan Supreme Court 99,363); 10,397 held back as protected. The Supreme Court figure is the Court's own case numbering (the highest case number seen for each register and year, 2008 onwards), because its database shows no total; it is a lower bound. The appeal-court figure is the number of their decisions (letters excluded) in the courts' public register, 2019 onwards. First-instance courts are not included.
